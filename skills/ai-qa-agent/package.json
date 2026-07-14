@@ -1,0 +1,9 @@
+{
+  "name": "ai-qa-agent-scripts",
+  "version": "1.0.0",
+  "description": "Puppeteer helper scripts for the ai-qa-agent Claude skill",
+  "private": true,
+  "dependencies": {
+    "puppeteer": "^24.43.1"
+  }
+}

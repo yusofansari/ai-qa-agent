@@ -1,0 +1,8 @@
+{
+  "name": "ai-qa-agent",
+  "description": "Autonomous AI QA agent that logs into any web-app dashboard with Puppeteer, explores every page, and hunts bugs, tears down competitor products, or auto-generates a user manual.",
+  "version": "1.0.0",
+  "author": { "name": "Yusof Ansari" },
+  "repository": "https://github.com/yusofansari/ai-qa-agent",
+  "license": "MIT"
+}

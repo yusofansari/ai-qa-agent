@@ -1,0 +1,14 @@
+# secrets & sessions — NEVER commit
+.env
+.profile/
+**/.profile/
+*.creds
+
+# generated output
+shots/
+manual/assets/
+*.log
+
+# node
+node_modules/
+npm-debug.log*

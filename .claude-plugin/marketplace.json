@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "name": "yusof-tools",
+  "owner": { "name": "Yusof Ansari" },
+  "plugins": [
+    {
+      "name": "ai-qa-agent",
+      "description": "Autonomous AI QA agent for web-app dashboards — bug hunting, competitor teardowns, and user manuals, driven by Claude + Puppeteer.",
+      "source": "github.com/yusofansari/ai-qa-agent"
+    }
+  ]
+}
